@@ -3,5 +3,7 @@ layout: default
 ---
 
 <h1><%= data.title %></h1>
-
+<div class="image-container">
+    <img src="<%= relative_url data.image %>" width=25% />
+</div>
 <%= yield %>

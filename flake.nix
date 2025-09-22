@@ -31,6 +31,7 @@
               gems
               ruby
               bundix
+              nodejs_24
             ];
           };
       });

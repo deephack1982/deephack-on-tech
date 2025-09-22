@@ -1,9 +1,16 @@
+<% if false %>
 <header>
   <img src="<%= relative_url '/images/logo.svg' %>" alt="Logo" />
 </header>
+<% end %>
+
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.5.2/css/all.css">
 
 <nav>
   <ul>
+    <li><a href="https://bsky.app/profile/deephackontech.bsky.social"<i class="fab fa-bluesky" style='font-size:30px'></i></a></li>
+    <li><a href="https://www.youtube.com/@DeephackOnTech"<i class="fab fa-youtube" style='font-size:30px'></i></a></li>
+    <li><a href="https://www.github.com/deephack1982"<i class="fab fa-github" style='font-size:30px'></i></a></li>
     <li><a href="<%= relative_url '/' %>">Home</a></li>
     <li><a href="<%= relative_url '/about' %>">About</a></li>
     <li><a href="<%= relative_url '/posts' %>">Posts</a></li>
