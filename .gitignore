@@ -42,4 +42,6 @@ yarn-debug.log*
 !/tmp/pids/.keep
 
 # Ignore direnv
-.direnv
+.direnv/
+
+result
